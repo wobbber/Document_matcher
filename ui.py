@@ -42,8 +42,6 @@ class ReportPackageAssemblerUI:
                 api_key = os.getenv('GEMINI_API_KEY')
 
             # Option 3: Hardcoded key (NOT RECOMMENDED FOR PRODUCTION)
-            if not api_key:
-                api_key = "AIzaSyDZUv0QDHHD9ytqyHLYyG2V139MbYEl6lM"  # Replace with your actual key
 
             if not api_key:
                 st.error("No API key found. Please provide a Gemini API key.")

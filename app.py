@@ -249,7 +249,7 @@ class ReportPackageAssembler:
         """
         try:
             # Configure the API key
-            genai.configure(api_key="AIzaSyCtmG9Ho8eUPgwkRF9s7iU_z-S0r07CsIw")  # Replace with your actual API key
+            genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
             # Initialize the Gemini model
             self.model = genai.GenerativeModel("gemini-1.5-flash")
